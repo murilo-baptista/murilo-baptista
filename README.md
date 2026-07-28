@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **murilo-baptista/murilo-baptista** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -15,15 +13,19 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## Olá, eu sou o Murilo 👋
+## Olá, eu sou o Murilo
 
-Estudante de curso técnico em Informática, de São Paulo. Passo a maior parte do
+Estudante de Informática, de São Paulo. Passo a maior parte do
 tempo aprendendo **Java** e, mais recentemente, desenvolvimento web com
 **Spring Boot** e **Angular**.
 
 Gosto de projetos que me obrigam a organizar as coisas direito — arquitetura em
 camadas, banco de dados modelado com cuidado e um fluxo de Git que a equipe
 inteira consiga seguir.
+
+### Escolaridade
+- Técnico em Informática para Internet integrado ao Ensino Médio pela Fundação Instituto Tecnológico de Osasco (Finalizado em 2026)
+- Engenharia de Software (Iniciado em 2027)
 
 ---
 
@@ -36,18 +38,18 @@ painel da cozinha e dashboard do gerente).
 Trabalho em equipe de 4 pessoas, e sou o **responsável pelo backend**. Além do
 código, fui quem estruturou o fluxo de Git do projeto: branches
 `main` / `develop` / `feature`, um [guia de Git](https://github.com/ZK-Tshz/Athenas-Sys/blob/develop/docs/GIT.md)
-escrito para o time (que está aprendendo Git agora) e proteção de branch para
+escrito para o time (estamos todos aprendendo agora sobre Git) e proteção de branch para
 que nada entre na `main` sem passar por Pull Request.
 
 - **Backend:** Java 17 · Spring Boot · Spring Data JPA · MySQL
 - **Frontend:** Angular · TypeScript
-- **Ferramentas:** Maven · Git · MySQL Workbench
+- **Ferramentas:** Maven · Git · MySQL Workbench · IntelliJ · VS Code
 
 ---
 
 ### 🌱 Estudando agora
 
-- Aprofundando **Spring Boot** (APIs REST, validação, JPA)
+- Aprendendo **Spring Boot** (APIs REST, validação, JPA)
 - **Angular** e TypeScript
 - Modelagem de banco de dados relacional
 
@@ -67,6 +69,6 @@ que nada entre na `main` sem passar por Pull Request.
 
 ### 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](<COLE_AQUI_SEU_LINKEDIN>)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:<SEU_EMAIL>)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/murilo-baptista-de-oliveira)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:murilo.bap.oliv@gmail.com)
 
